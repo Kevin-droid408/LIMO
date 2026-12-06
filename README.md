@@ -3,7 +3,7 @@
 
 LIMO is a small 32-bit load-store processor whose assembly language is Sesotho. It is derived from RISC-V (RV32I). It has a 16 registers instead of 32 like the RISC-V RV32I.
 
-| **Repository** | https://github.com/Kevin-droid408/Computer-Architecture |
+| **Repository** | https://github.com/Kevin-droid408/LIMO |
 ## Running the simulator
 
 The simulator is plain HTML, CSS and JavaScript. It has no build step, no server and no dependencies.
@@ -115,7 +115,7 @@ The scripts share global variables and must load in the order `assembler.js`, `p
 
 ## AI use
 
-AI tools were used for exploration and drafting. Each use is declared in [`AI_USE.md`](AI_USE.md) with the tool, its purpose and what the team changed. Every member must be able to explain the code they submit.
+AI tools were used for exploration and drafting. 
 
 ## References
 
